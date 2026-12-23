@@ -1,0 +1,46 @@
+body {
+    text-align: center;
+}
+
+.container {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 40px;
+    display: flex;
+}
+
+.glass {
+    width: 100px;
+    height: 200px;
+    border: 3px solid #999;
+    border-radius: 0 0 20px 20px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+}
+
+.liquid {
+    width: 100%;
+    height: 70%;
+    
+    
+}
+
+.coffee {
+    background-color: #5a3a22;
+}
+
+.tea {
+    background-color: #e0a34a;
+}
+
+#pourBtn {
+    padding: 10px 24px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.glass-item p {
+    margin: 8px 0 0 0;
+}
